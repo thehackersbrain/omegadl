@@ -5,11 +5,7 @@ setup(
     version="0.1.0",
     py_modules=["main"],
     python_requires=">=3.8",
-    install_requires=[
-        "rich",
-        "requests",
-        "img2pdf",
-    ],
+    install_requires=["rich", "requests", "img2pdf", "beautifulsoup4"],
     entry_points={
         "console_scripts": [
             "omegadl=main:main",
